@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-02-13",
+    "repository": "https://github.com/wyrdness/dokkaebi",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+  "phenomenon": {
+    "id": "dokkaebi",
+    "name": "Dokkaebi (도깨비)",
+    "aliases": [],
+    "category": "THAT_CELEBRATES_KOREAN_ANIMISTIC_HERITAGE_WHILE_TEACHING_IMPORTANT_LESSONS_ABOUT_WASTE,_RESPECT,_AND_THE_INTERCONNECTION_OF_MATERIAL_AND_SPIRITUAL_WORLDS.",
+    "subcategory": "features:",
+    "tags": [
+      "folklore",
+      "mythology"
+    ],
+    "status": "documented",
+    "description": {
+      "summary": "The dokkaebi (도깨비) stands as one of the most distinctive and beloved supernatural entities in Korean folklore, representing a uniquely Korean mythological tradition that differs significantly from similar creatures in neighboring East Asian cultures.",
+      "full": "The dokkaebi (도깨비) stands as one of the most distinctive and beloved supernatural entities in Korean folklore, representing a uniquely Korean mythological tradition that differs significantly from similar creatures in neighboring East Asian cultures. Often mistranslated as \\\"goblin,\\\" \\\"troll,\\\" or \\\"demon,\\\" the dokkaebi defies easy categorization, embodying characteristics that range from mischievous trickster to helpful household spirit, from fearsome supernatural being to comedic buffoon. This complexity and ambiguity make the dokkaebi one of the most culturally significant and psychologically rich figures in Korean mythology. Unlike the malevolent oni (鬼) of Japanese folklore or the various demon categories in Chinese tradition, the dokkaebi occupies a morally ambiguous position in Korean cosmology. These spirits are neither purely good nor evil, but rather capricious beings whose actions depend on circumstances, mood, and their treatment by humans. They can bestow wealth and good fortune on those who treat them well, or play troublesome pranks on those who offend them. This moral flexibility reflects traditional Korean philosophical attitudes that embrace paradox and avoid rigid categorization. The origins of dokkaebi are intimately connected to Korean material culture and daily life. According to tradition, dokkaebi are born from inanimate objects—particularly old, bloodstained, or discarded tools and implements—that acquire spiritual essence over time. A broom that absorbed years of household energy, an axe stained with blood from countless uses, a club left forgotten for decades—these objects can spontaneously generate dokkaebi spirits. This animistic belief reflects Korea's shamanic heritage and the idea that all things possess or can develop spiritual essence. Physically, dokkaebi are typically described as humanoid beings with distinctive features: wild, unkempt hair (often red or bright in color), sometimes a single horn protruding from the forehead, and frequently depicted carrying a magical club or staff (도깨비방망이, dokkaebi bangmangi). They may wear traditional Korean clothing or appear partially clothed, and their size ranges from smaller than humans to imposingly large. Some traditions describe them as having only one leg, while others depict them as completely human in form but possessing supernatural strength and abilities. The dokkaebi's role in Korean culture extends far beyond simple folklore. These spirits embody Korean attitudes toward wealth, fortune, morality, entertainment, and the relationship between humans and the supernatural world. They appear in countless folk tales, are invoked in traditional games and children's play, feature prominently in proverbs and idioms, and continue to influence contemporary Korean popular culture through film, television, literature, and art."
+    },
+    "etymology": {
+      "origin": "Unknown",
+      "meaning": "To be documented",
+      "first_use": "Unknown"
+    }
+  },
+  "classification": {
+    "taxonomy": {
+      "category": "THAT_CELEBRATES_KOREAN_ANIMISTIC_HERITAGE_WHILE_TEACHING_IMPORTANT_LESSONS_ABOUT_WASTE,_RESPECT,_AND_THE_INTERCONNECTION_OF_MATERIAL_AND_SPIRITUAL_WORLDS.",
+      "type": "features:",
+      "subtype": "Unknown",
+      "variant": "Unknown"
+    },
+    "related_phenomena": []
+  },
+  "characteristics": {
+    "physical": {
+      "features": [],
+      "morphology": "See README.md for detailed physical description"
+    },
+    "abilities": [],
+    "behavior": {
+      "activity_period": "unknown",
+      "disposition": "unknown",
+      "habitat_preference": []
+    }
+  },
+  "distribution": {
+    "range": {
+      "description": "Unknown",
+      "continents": [],
+      "countries": [],
+      "regions": []
+    },
+    "hotspots": [],
+    "temporal": {
+      "first_recorded": {
+        "date": "Unknown",
+        "circa": true,
+        "source": "Traditional folklore"
+      }
+    }
+  },
+  "history": {
+    "origins": {
+      "cultural_roots": "Unknown",
+      "earliest_accounts": "See README.md for historical details",
+      "folklore_connections": "Unknown"
+    },
+    "timeline": []
+  },
+  "sightings": {
+    "statistics": {
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0
+    },
+    "notable": [],
+    "database_path": "./sightings/"
+  },
+  "evidence": {
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": []
+  },
+  "theories": {
+    "paranormal": [],
+    "scientific": [],
+    "skeptical": []
+  },
+  "cultural": {
+    "folklore": {
+      "traditions": [],
+      "stories": [],
+      "beliefs": "See README.md for cultural context"
+    },
+    "popular_culture": {
+      "literature": [],
+      "film_tv": [],
+      "games": [],
+      "other": []
+    }
+  },
+  "research": {
+    "researchers": [],
+    "organizations": [],
+    "ongoing_studies": "None documented"
+  },
+  "sources": []
+}
