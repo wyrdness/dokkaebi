@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/dokkaebi",
     "maintainers": [
       {
@@ -18,69 +18,121 @@
   },
   "phenomenon": {
     "id": "dokkaebi",
-    "name": "Dokkaebi (도깨비)",
-    "aliases": [],
-    "category": "THAT_CELEBRATES_KOREAN_ANIMISTIC_HERITAGE_WHILE_TEACHING_IMPORTANT_LESSONS_ABOUT_WASTE,_RESPECT,_AND_THE_INTERCONNECTION_OF_MATERIAL_AND_SPIRITUAL_WORLDS.",
-    "subcategory": "features:",
+    "name": "Dokkaebi",
+    "aliases": [
+      { "name": "도깨비", "language": "Korean", "region": "Korea", "meaning": "Native Korean term, often loosely translated as 'goblin' or 'ogre'" },
+      { "name": "Tokkaebi", "language": "Korean (McCune-Reischauer)", "region": "Korea" },
+      { "name": "Cham dokkaebi", "language": "Korean", "meaning": "Mischievous variety" },
+      { "name": "Gae dokkaebi", "language": "Korean", "meaning": "Evil variety" },
+      { "name": "Oedari dokkaebi", "language": "Korean", "meaning": "One-legged ssireum-loving variety" },
+      { "name": "Oenun dokkaebi", "language": "Korean", "meaning": "One-eyed variety" },
+      { "name": "Nat dokkaebi", "language": "Korean", "meaning": "Daytime-appearing variety" }
+    ],
+    "category": "ENTITY_SPIRIT",
+    "subcategory": "Object-born nature spirit",
     "tags": [
-      "folklore",
-      "mythology"
+      "korean-folklore",
+      "spirit",
+      "mischief",
+      "fortune",
+      "shamanism",
+      "east-asia"
     ],
     "status": "documented",
     "description": {
-      "summary": "The dokkaebi (도깨비) stands as one of the most distinctive and beloved supernatural entities in Korean folklore, representing a uniquely Korean mythological tradition that differs significantly from similar creatures in neighboring East Asian cultures.",
-      "full": "The dokkaebi (도깨비) stands as one of the most distinctive and beloved supernatural entities in Korean folklore, representing a uniquely Korean mythological tradition that differs significantly from similar creatures in neighboring East Asian cultures. Often mistranslated as \\\"goblin,\\\" \\\"troll,\\\" or \\\"demon,\\\" the dokkaebi defies easy categorization, embodying characteristics that range from mischievous trickster to helpful household spirit, from fearsome supernatural being to comedic buffoon. This complexity and ambiguity make the dokkaebi one of the most culturally significant and psychologically rich figures in Korean mythology. Unlike the malevolent oni (鬼) of Japanese folklore or the various demon categories in Chinese tradition, the dokkaebi occupies a morally ambiguous position in Korean cosmology. These spirits are neither purely good nor evil, but rather capricious beings whose actions depend on circumstances, mood, and their treatment by humans. They can bestow wealth and good fortune on those who treat them well, or play troublesome pranks on those who offend them. This moral flexibility reflects traditional Korean philosophical attitudes that embrace paradox and avoid rigid categorization. The origins of dokkaebi are intimately connected to Korean material culture and daily life. According to tradition, dokkaebi are born from inanimate objects—particularly old, bloodstained, or discarded tools and implements—that acquire spiritual essence over time. A broom that absorbed years of household energy, an axe stained with blood from countless uses, a club left forgotten for decades—these objects can spontaneously generate dokkaebi spirits. This animistic belief reflects Korea's shamanic heritage and the idea that all things possess or can develop spiritual essence. Physically, dokkaebi are typically described as humanoid beings with distinctive features: wild, unkempt hair (often red or bright in color), sometimes a single horn protruding from the forehead, and frequently depicted carrying a magical club or staff (도깨비방망이, dokkaebi bangmangi). They may wear traditional Korean clothing or appear partially clothed, and their size ranges from smaller than humans to imposingly large. Some traditions describe them as having only one leg, while others depict them as completely human in form but possessing supernatural strength and abilities. The dokkaebi's role in Korean culture extends far beyond simple folklore. These spirits embody Korean attitudes toward wealth, fortune, morality, entertainment, and the relationship between humans and the supernatural world. They appear in countless folk tales, are invoked in traditional games and children's play, feature prominently in proverbs and idioms, and continue to influence contemporary Korean popular culture through film, television, literature, and art."
+      "summary": "Dokkaebi are legendary creatures of Korean folklore, often loosely translated as 'goblins' but distinct from East Asian demons; they arise from the spiritual possession of inanimate objects and are known for mischief, supernatural strength, and the magical club known as the dokkaebi bangmangi.",
+      "full": "Dokkaebi (도깨비) are supernatural beings central to Korean folklore. Unlike Japanese oni or Chinese demons, they are not malevolent by default and are not the spirits of the dead — they are instead said to emerge through the spiritual possession of inanimate household objects, particularly old, discarded tools or items stained with human blood. Korean tradition records numerous types of dokkaebi, including the cham (mischievous), gae (evil), oedari (one-legged), oenun (one-eyed), and nat (daytime-appearing) varieties. Dokkaebi are typically described as wearing traditional hanbok and as being associated with a tall blue flame (dokkaebi-bul) that heralds their appearance. Their two famous magical artifacts are the dokkaebi gamtu, a hat that grants invisibility, and the dokkaebi bangmangi, a magic club that can summon objects. Folktales often describe humans defeating dokkaebi at ssireum (Korean wrestling) by exploiting their one-sided weakness, and the creatures are said to fear blood. Dokkaebi appear in some of the earliest Korean literary records — most famously the Silla-era tale 'Lady Dohwa and Bachelor Bihyeong' preserved in the Goryeo-era Memorabilia of the Three Kingdoms (Samguk Yusa) — and remain a central feature of Korean popular culture."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Native Korean (도깨비). Earlier forms include 돗가비 (dotgabi) attested in 15th-century Korean texts.",
+      "meaning": "Often glossed as 'goblin' or 'ogre' but with no exact English equivalent; the term refers to a class of object-born nature spirits in Korean tradition.",
+      "first_use": "Earliest extant references in Korean literature trace to the Silla and Goryeo periods (e.g., the tale of Lady Dohwa and Bachelor Bihyeong in the Samguk Yusa, compiled 13th century)."
     }
   },
   "classification": {
     "taxonomy": {
-      "category": "THAT_CELEBRATES_KOREAN_ANIMISTIC_HERITAGE_WHILE_TEACHING_IMPORTANT_LESSONS_ABOUT_WASTE,_RESPECT,_AND_THE_INTERCONNECTION_OF_MATERIAL_AND_SPIRITUAL_WORLDS.",
-      "type": "features:",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "category": "ENTITY_SPIRIT",
+      "type": "Object-born nature spirit",
+      "subtype": "Korean folkloric being",
+      "variant": "Multiple traditional varieties (cham, gae, oedari, oenun, nat, etc.)"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "oni", "name": "Oni", "relationship": "similar", "description": "Japanese demon often inappropriately equated with dokkaebi" },
+      { "id": "tsukumogami", "name": "Tsukumogami", "relationship": "similar", "description": "Japanese spirits born from old tools and household objects" },
+      { "id": "domovoi", "name": "Domovoi", "relationship": "similar", "description": "Slavic household spirit with comparable trickster/protector duality" },
+      { "id": "duende", "name": "Duende", "relationship": "similar", "description": "Iberian and Latin American small humanoid spirits" }
+    ]
   },
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "coloration": ["dark hair (often described as wild)", "skin tones varying by tradition"],
+      "features": [
+        { "feature": "Wild or unkempt hair", "description": "Frequently depicted with disordered hair", "frequency": "common" },
+        { "feature": "Single horn", "description": "Some traditions depict a single horn protruding from the forehead, partly conflated with imagery from oni-style roof tiles", "frequency": "occasional" },
+        { "feature": "One leg", "description": "The oedari dokkaebi is described as having a single leg, exploited as a wrestling weakness in folktales", "frequency": "occasional" },
+        { "feature": "One eye", "description": "The oenun dokkaebi is described as one-eyed and voracious", "frequency": "occasional" },
+        { "feature": "Hanbok or partial clothing", "description": "Often shown wearing traditional Korean dress", "frequency": "common" }
+      ],
+      "morphology": "Dokkaebi are humanoid in form but vary widely between traditions in size, number of limbs, and facial features. They are not the spirits of dead humans (which Korean folklore distinguishes as gwishin) but originate from the spiritual essence of long-used or blood-stained objects."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Granting wealth and good fortune", "description": "Can bestow harvests, catches, and riches on humans they favor", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Mischief and pranks", "description": "Commonly play tricks on travelers and challenge them to ssireum (Korean wrestling)", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Dokkaebi gamtu", "description": "A magical hat granting invisibility to its wearer", "frequency": "occasional", "evidence_level": "folklore" },
+      { "ability": "Dokkaebi bangmangi", "description": "A magic club that can summon objects when struck — Korea's most iconic dokkaebi artifact", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Dokkaebi-bul", "description": "Producing a tall blue flame or glimmering light that heralds their presence", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Defenders against evil spirits", "description": "Some regional traditions invoke dokkaebi imagery on roof tiles and ritual objects to ward off malevolent forces", "frequency": "common", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "variable",
+      "social_structure": "variable",
+      "habitat_preference": ["rural homesteads", "abandoned buildings", "mountain trails", "ravines and bridges"],
+      "diet": "Said to enjoy buckwheat jelly, sorghum, red bean rice cakes, and mashed sorghum.",
+      "patterns": [
+        "Encounter humans on remote roads and challenge them to ssireum",
+        "Reward generosity and respectful treatment with wealth",
+        "Punish greed or rudeness with pranks or misfortune",
+        "Said to fear blood — featured in folktales as a defense"
+      ]
     }
   },
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Korean Peninsula, with strong presence across both modern South Korea and North Korea, and within Korean diaspora communities globally.",
+      "continents": ["Asia"],
+      "countries": ["South Korea", "North Korea"],
+      "regions": [
+        "Korean Peninsula",
+        "Jeju (regional dokkaebi traditions)",
+        "Korean diaspora worldwide"
+      ]
     },
     "hotspots": [],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "Pre-13th century",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Tale of Lady Dohwa and Bachelor Bihyeong, recorded in the Samguk Yusa (compiled c. 1281)"
+      },
+      "peak_activity_periods": [
+        { "period": "Joseon period (1392–1897)", "description": "Numerous folktale anthologies record dokkaebi narratives" },
+        { "period": "2010s–present", "description": "Resurgence of dokkaebi imagery in K-drama, K-pop, and gaming" }
+      ]
     }
   },
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Rooted in Korean shamanic and animist traditions in which long-used or blood-stained objects can develop spiritual essence; conceptually distinct from human-derived ghosts (gwishin).",
+      "earliest_accounts": "The Silla-era tale 'Lady Dohwa and Bachelor Bihyeong' preserved in the Samguk Yusa (Memorabilia of the Three Kingdoms), compiled by the monk Iryeon in the late 13th century, is among the earliest extant literary appearances.",
+      "folklore_connections": "Connected within East Asia to traditions of object spirits (cf. Japanese tsukumogami) but doctrinally and culturally distinct."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "Pre-13th century", "event": "Tale of Lady Dohwa and Bachelor Bihyeong, set in Silla, recorded in the Samguk Yusa", "significance": "Earliest extant literary appearance of dokkaebi-like beings", "source": "Samguk Yusa (compiled c. 1281)" },
+      { "date": "1392-01-01", "event": "Joseon period anthologies begin recording dokkaebi folktales", "significance": "Crystallization of dokkaebi typology in written tradition", "source": "Joseon-era folktale anthologies" },
+      { "date": "2016-12-02", "event": "Premiere of the tvN drama Guardian: The Lonely and Great God ('Dokkaebi'), starring Gong Yoo", "significance": "Triggered a major modern revival of dokkaebi imagery", "source": "tvN broadcast" }
+    ],
+    "modern_era": "Dokkaebi remain a major cultural touchstone in Korean popular media, including K-drama, K-pop, comic books, and video games. The tvN drama Guardian: The Lonely and Great God (2016–2017) is widely credited with reinvigorating dokkaebi as a romantic and supernatural figure for a global audience."
   },
   "sightings": {
     "statistics": {
@@ -97,30 +149,90 @@
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "dokkaebi-evidence-samguk-yusa",
+        "type": "manuscript",
+        "name": "Samguk Yusa (Memorabilia of the Three Kingdoms)",
+        "date": "c. 1281",
+        "description": "Compiled by the Goryeo monk Iryeon; preserves the Silla-era tale of Lady Dohwa and Bachelor Bihyeong, which features dokkaebi-like beings.",
+        "status": "verified",
+        "analysis": "Foundational literary attestation of dokkaebi tradition.",
+        "source": "Samguk Yusa"
+      }
+    ]
   },
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "Object-born nature spirit",
+        "description": "Traditional Korean view that dokkaebi arise from the latent spiritual essence of long-used or blood-stained objects.",
+        "proponents": ["Korean folkloric tradition"],
+        "evidence_cited": ["Folktale corpus", "Roof tile and amulet iconography"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Folkloric narrative tradition",
+        "description": "From a folkloristic perspective, dokkaebi are a literary and oral tradition rather than empirical entities, encoding cultural attitudes toward wealth, propriety, and the spirit world.",
+        "proponents": ["Korean folklorists and cultural historians"],
+        "evidence_cited": ["Continuous textual tradition from Silla through Joseon to modern media"]
+      }
+    ]
   },
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Korean shamanism (musok)",
+        "Joseon-era folktale tradition",
+        "Regional Jeju dokkaebi worship and ritual"
+      ],
+      "stories": [
+        "Lady Dohwa and Bachelor Bihyeong (Samguk Yusa)",
+        "The Old Man Who Befriended a Dokkaebi (and the cow's-blood tale)",
+        "Folktales of ssireum matches between humans and oedari dokkaebi"
+      ],
+      "beliefs": "Dokkaebi are seen as morally ambiguous beings whose treatment of humans depends on the human's behavior toward them; they are distinct from gwishin (ghosts of the dead)."
+    },
+    "indigenous": {
+      "cultures": ["Korean"],
+      "significance": "Integral to traditional Korean cosmology and shamanic practice; iconography appears on traditional roof tiles (kiwa) and ritual objects.",
+      "sensitivity_note": "English-language sources often translate dokkaebi as 'goblin', conflating it with European or Japanese figures; Korean writers typically prefer the untranslated term."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "Omniscient Reader's Viewpoint (web novel, 2018) — features dokkaebi as antagonists",
+        "Dragon Pearl (Yoon Ha Lee, 2019) — features a non-binary dokkaebi character"
+      ],
+      "film_tv": [
+        "Guardian: The Lonely and Great God ('Dokkaebi') — tvN, 2016–2017",
+        "KPop Demon Hunters (animated film, 2025) — incorporates dokkaebi elements"
+      ],
+      "games": [
+        "Tom Clancy's Rainbow Six Siege — operator named 'Dokkaebi'",
+        "DokeV — Pearl Abyss action-adventure title featuring dokkaebi"
+      ],
+      "music": [
+        "CLC — 'Hobgoblin' (도깨비) (2017)",
+        "A.C.E — 'Goblin: Favorite Boys' (도깨비) (2020)",
+        "xikers — 'Tricky House' (2023)"
+      ],
+      "other": [
+        "Traditional kiwa (roof tile) dokkaebi iconography preserved in temples and museums"
+      ]
     }
   },
   "research": {
     "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "organizations": [
+      { "name": "National Folk Museum of Korea", "url": "https://www.nfm.go.kr", "focus": "Korean folkloric tradition including dokkaebi narratives and material culture" }
+    ],
+    "ongoing_studies": "Ongoing scholarship in Korean folklore studies and museum-curated retellings continues to document dokkaebi tradition; no scientific investigation is conducted, as dokkaebi are studied as cultural rather than empirical entities."
   },
-  "sources": []
+  "sources": [
+    { "id": "wikipedia-dokkaebi", "type": "website", "title": "Dokkaebi", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Dokkaebi", "accessed": "2026-05-07" },
+    { "id": "samguk-yusa", "type": "book", "title": "Samguk Yusa (Memorabilia of the Three Kingdoms)", "authors": ["Iryeon"], "date": "c. 1281" }
+  ]
 }
